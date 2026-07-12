@@ -1,0 +1,121 @@
+/* ===========================================================
+   ENTRE ÁGUAS EXPERIENCE
+   Design Tokens v1.0
+   Mais do que uma hospedagem. Uma experiência.
+=========================================================== */
+
+/* ==========================
+   CORES
+========================== */
+
+:root{
+
+    --primary:#556B5D;
+    --primary-light:#7D9485;
+
+    --secondary:#6F97A8;
+
+    --background:#F8F6F2;
+    --surface:#FFFFFF;
+
+    --text:#2F2F2F;
+    --text-light:#767676;
+
+    --border:#E9E6DF;
+
+    --success:#6DA36A;
+    --warning:#E8B04D;
+    --danger:#D66A6A;
+
+}
+
+/* ==========================
+   TIPOGRAFIA
+========================== */
+
+:root{
+
+    --font:"Poppins",sans-serif;
+
+    --display:42px;
+
+    --title:32px;
+
+    --subtitle:22px;
+
+    --body:16px;
+
+    --small:14px;
+
+    --caption:12px;
+
+}
+
+/* ==========================
+   ESPAÇAMENTOS
+========================== */
+
+:root{
+
+    --space-1:8px;
+    --space-2:16px;
+    --space-3:24px;
+    --space-4:32px;
+    --space-5:48px;
+    --space-6:64px;
+
+}
+
+/* ==========================
+   BORDAS
+========================== */
+
+:root{
+
+    --radius-sm:12px;
+
+    --radius-md:20px;
+
+    --radius-lg:30px;
+
+    --radius-xl:40px;
+
+    --radius-pill:999px;
+
+}
+
+/* ==========================
+   SOMBRAS
+========================== */
+
+:root{
+
+    --shadow-soft:0 10px 30px rgba(0,0,0,.05);
+
+    --shadow-medium:0 20px 45px rgba(0,0,0,.08);
+
+}
+
+/* ==========================
+   TRANSIÇÕES
+========================== */
+
+:root{
+
+    --transition-fast:.25s;
+
+    --transition-normal:.4s;
+
+    --transition-slow:.8s;
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+:root{
+
+    --container:1200px;
+
+}

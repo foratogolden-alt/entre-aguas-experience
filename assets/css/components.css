@@ -1,0 +1,129 @@
+/* ==========================================================
+   HERO CARD
+========================================================== */
+
+.hero-card{
+
+    background:#FFFFFF;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:all .30s ease;
+
+}
+
+.hero-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.hero-card-image{
+
+    width:100%;
+
+    aspect-ratio:16/9;
+
+    overflow:hidden;
+
+}
+
+.hero-card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:transform .6s ease;
+
+    display:block;
+
+}
+
+.hero-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.hero-card-body{
+
+    padding:26px;
+
+}
+
+.hero-card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    margin-bottom:18px;
+
+}
+
+.hero-card-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.hero-card-icon{
+
+    font-size:26px;
+
+}
+
+.hero-card-header h2{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    color:var(--primary);
+
+}
+
+.hero-card-description{
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    color:var(--text-light);
+
+}
+
+.hero-card-arrow{
+
+    font-size:30px;
+
+    color:var(--primary);
+
+    transition:all .30s ease;
+
+}
+
+.hero-card:hover .hero-card-arrow{
+
+    transform:translateX(8px);
+
+}

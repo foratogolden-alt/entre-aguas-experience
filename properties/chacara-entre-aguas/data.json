@@ -1,0 +1,255 @@
+{
+  "id": "chacara-entre-aguas",
+  "name": "Chácara Entre Águas",
+  "brand": "Entre Águas Experience",
+  "version": "2.0",
+
+  "location": {
+    "city": "Socorro",
+    "state": "SP",
+    "country": "Brasil"
+  },
+
+  "welcome": {
+    "title": "Bem-vindo à Chácara Entre Águas",
+    "subtitle": "Mais do que uma hospedagem. Uma experiência.",
+    "button": "Começar",
+    "petFriendly": "Seu melhor amigo também é bem-vindo."
+  },
+
+  "images": {
+    "logo": "images/logo.png",
+    "splash": "images/splash.jpg"
+  },
+
+  "hostTip": {
+    "title": "Dica do Anfitrião",
+    "text": "Reserve alguns minutos para apreciar o pôr do sol na piscina. É um dos momentos mais bonitos da Chácara Entre Águas."
+  },
+
+  "concierge": [
+    {
+      "id": "accommodation",
+      "target": "piscina",
+      "title": "Conheça sua Hospedagem",
+      "icon": "🏡",
+      "description": "Descubra todos os ambientes e saiba como aproveitar cada espaço.",
+      "image": "images/piscina.jpg"
+    },
+    {
+      "id": "region",
+      "target": "socorro",
+      "title": "Explore a Região",
+      "icon": "🌄",
+      "description": "Restaurantes, cafeterias, passeios e experiências selecionadas.",
+      "image": "images/regiao.jpg"
+    },
+    {
+      "id": "connectivity",
+      "target": "wifi",
+      "title": "Conectividade",
+      "icon": "📶",
+      "description": "Wi-Fi, Smart TV, Alexa e outras facilidades da casa.",
+      "image": "images/sala.jpg"
+    },
+    {
+      "id": "contact",
+      "target": "anfitriao",
+      "title": "Fale com o Anfitrião",
+      "icon": "💬",
+      "description": "Sempre que precisar estaremos à disposição.",
+      "image": "images/varanda.jpg"
+    }
+  ],
+
+  "accommodation": [
+    {
+      "id": "piscina",
+      "category": "accommodation",
+      "title": "Piscina",
+      "icon": "🏊",
+      "badge": "⭐ Favorito dos hóspedes",
+      "subtitle": "O lugar preferido para relaxar.",
+      "image": "images/piscina.jpg",
+      "description": "Piscina aquecida por energia solar com vista para as montanhas.",
+      "highlights": [
+        "Piscina aquecida",
+        "Vista panorâmica",
+        "Espreguiçadeiras",
+        "Iluminação noturna"
+      ],
+      "hostTip": "Ao entardecer acenda a iluminação da piscina para aproveitar um visual incrível."
+    },
+    {
+      "id": "gourmet",
+      "category": "accommodation",
+      "title": "Espaço Gourmet",
+      "icon": "🍖",
+      "badge": "🔥 Ideal para reunir amigos",
+      "subtitle": "Tudo para um ótimo churrasco.",
+      "image": "images/gourmet.jpg",
+      "description": "Ambiente completo para preparar refeições e reunir a família.",
+      "highlights": [
+        "Churrasqueira",
+        "Cooktop",
+        "Mesa para 8 pessoas",
+        "Utensílios completos"
+      ],
+      "hostTip": "Após utilizar a churrasqueira, descarte as brasas somente quando estiverem totalmente frias."
+    },
+    {
+      "id": "cozinha",
+      "category": "accommodation",
+      "title": "Cozinha",
+      "icon": "🍳",
+      "badge": "👨‍🍳 Completa",
+      "subtitle": "Tudo pronto para cozinhar.",
+      "image": "images/cozinha.jpg",
+      "description": "Cozinha equipada para preparar desde um café da manhã até um jantar completo.",
+      "highlights": [
+        "Geladeira",
+        "Micro-ondas",
+        "Liquidificador",
+        "Louças completas",
+        "Panelas"
+      ],
+      "hostTip": "Caso utilize muitos utensílios, pedimos a gentileza de lavá-los após o uso."
+    },
+    {
+      "id": "sala",
+      "category": "accommodation",
+      "title": "Sala",
+      "icon": "🛋",
+      "badge": "🎬 Cinema em família",
+      "subtitle": "Conforto para todos.",
+      "image": "images/sala.jpg",
+      "description": "Sala ampla integrada com TV, streaming e Alexa.",
+      "highlights": [
+        "TV 65\"",
+        "Netflix",
+        "Prime Video",
+        "Alexa",
+        "Ar-condicionado"
+      ],
+      "hostTip": "Use a Alexa para ouvir músicas, consultar a previsão do tempo ou programar alarmes."
+    },
+    {
+      "id": "suites",
+      "category": "accommodation",
+      "title": "Suítes",
+      "icon": "🛏",
+      "badge": "😴 Descanso garantido",
+      "subtitle": "Padrão de hotel.",
+      "image": "images/suites.jpg",
+      "description": "Suítes preparadas com enxoval premium para noites tranquilas.",
+      "highlights": [
+        "Ar-condicionado",
+        "Enxoval premium",
+        "Travesseiros extras",
+        "Blackout"
+      ],
+      "hostTip": "Caso precise de roupa de cama extra, fale conosco."
+    },
+    {
+      "id": "banheiros",
+      "category": "accommodation",
+      "title": "Banheiros",
+      "icon": "🚿",
+      "badge": "✨ Sempre prontos",
+      "subtitle": "Conforto durante toda a estadia.",
+      "image": "images/banheiro.jpg",
+      "description": "Banheiros completos com tudo que você precisa.",
+      "highlights": [
+        "Água quente",
+        "Toalhas",
+        "Secador",
+        "Amenities"
+      ],
+      "hostTip": "Evite descartar papel ou outros objetos no vaso sanitário."
+    },
+    {
+      "id": "pet",
+      "category": "accommodation",
+      "title": "Pet Friendly",
+      "icon": "🐾",
+      "badge": "❤️ Seu pet é bem-vindo",
+      "subtitle": "A família fica completa.",
+      "image": "images/pet.jpg",
+      "description": "Seu animal de estimação é muito bem-vindo na Chácara Entre Águas.",
+      "highlights": [
+        "Área externa",
+        "Ambiente seguro",
+        "Espaço para brincar"
+      ],
+      "hostTip": "Pedimos apenas que recolha as necessidades do seu pet e evite que ele suba em camas e sofás."
+    }
+  ],
+
+  "region": [
+    {
+      "id": "socorro",
+      "title": "Conheça Socorro",
+      "image": "images/socorro.jpg",
+      "description": "A cidade é referência em turismo de aventura, gastronomia e ecoturismo."
+    },
+    {
+      "id": "serra-negra",
+      "title": "Conheça Serra Negra",
+      "image": "images/serra-negra.jpg",
+      "description": "Conhecida pelas compras, cafés e clima agradável."
+    },
+    {
+      "id": "aguas-lindoia",
+      "title": "Conheça Águas de Lindóia",
+      "image": "images/aguas-lindoia.jpg",
+      "description": "Praças, fontes e passeios tranquilos para toda a família."
+    },
+    {
+      "id": "monte-siao",
+      "title": "Conheça Monte Sião",
+      "image": "images/monte-siao.jpg",
+      "description": "Capital nacional do tricô e excelente opção para compras."
+    }
+  ],
+
+  "connectivity": [
+    {
+      "id": "wifi",
+      "title": "Wi-Fi",
+      "icon": "📶",
+      "badge": "Internet",
+      "image": "images/sala.jpg",
+      "description": "Internet disponível em toda a propriedade.",
+      "highlights": [
+        "Rede: EntreAguas",
+        "Senha: 12345678"
+      ],
+      "hostTip": "Caso tenha dificuldade para conectar, reinicie o Wi-Fi do seu aparelho."
+    }
+  ],
+
+  "contact": [
+    {
+      "id": "anfitriao",
+      "title": "Fale com o Anfitrião",
+      "icon": "💬",
+      "badge": "Estamos à disposição",
+      "image": "images/varanda.jpg",
+      "description": "Durante sua hospedagem, conte conosco para qualquer necessidade.",
+      "highlights": [
+        "WhatsApp",
+        "Instagram",
+        "Atendimento rápido"
+      ],
+      "hostTip": "Preferencialmente entre em contato pelo WhatsApp."
+    }
+  ],
+
+  "houseRules": {
+    "checkin": "15:00",
+    "checkout": "11:00",
+    "pets": true,
+    "smoking": false,
+    "events": false
+  }
+}
