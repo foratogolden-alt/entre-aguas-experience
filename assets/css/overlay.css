@@ -1,0 +1,285 @@
+/* ==========================================================
+   DETAIL VIEW / BOTTOM SHEET
+========================================================== */
+
+#detail-view{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:1000;
+
+    pointer-events:none;
+
+}
+
+#detail-view.active{
+
+    pointer-events:auto;
+
+}
+
+.sheet-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.5);
+
+    opacity:0;
+
+    transition:opacity var(--transition-normal) ease;
+
+}
+
+#detail-view.active .sheet-overlay{
+
+    opacity:1;
+
+}
+
+.bottom-sheet{
+
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    max-height:88vh;
+
+    overflow-y:auto;
+
+    background:var(--surface);
+
+    border-radius:var(--radius-xl) var(--radius-xl) 0 0;
+
+    box-shadow:var(--shadow-medium);
+
+    transform:translateY(100%);
+
+    transition:transform var(--transition-normal) ease;
+
+}
+
+#detail-view.active .bottom-sheet{
+
+    transform:translateY(0);
+
+}
+
+.sheet-handle{
+
+    width:44px;
+    height:5px;
+
+    border-radius:var(--radius-pill);
+
+    background:var(--border);
+
+    margin:14px auto;
+
+}
+
+.sheet-image{
+
+    width:100%;
+
+    aspect-ratio:16/9;
+
+    object-fit:cover;
+
+}
+
+.sheet-content{
+
+    padding:var(--space-3) var(--space-3) var(--space-5);
+
+}
+
+.sheet-badge{
+
+    display:inline-block;
+
+    background:var(--background);
+
+    color:var(--primary);
+
+    font-size:var(--small);
+
+    font-weight:600;
+
+    padding:6px 16px;
+
+    border-radius:var(--radius-pill);
+
+    margin-bottom:var(--space-2);
+
+}
+
+.sheet-content h2{
+
+    font-size:var(--title);
+
+    color:var(--primary);
+
+    line-height:1.2;
+
+    margin-bottom:8px;
+
+}
+
+.sheet-subtitle{
+
+    color:var(--text-light);
+
+    font-weight:400;
+
+    font-size:var(--body);
+
+    margin-bottom:var(--space-2);
+
+}
+
+.sheet-description{
+
+    line-height:1.8;
+
+    color:var(--text);
+
+    margin-bottom:var(--space-3);
+
+}
+
+.sheet-section h3{
+
+    font-size:var(--small);
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    color:var(--text-light);
+
+    margin-bottom:var(--space-2);
+
+}
+
+.sheet-list{
+
+    list-style:none;
+
+    margin-bottom:var(--space-3);
+
+}
+
+.sheet-list li{
+
+    padding:10px 0;
+
+    border-bottom:1px solid var(--border);
+
+    color:var(--text);
+
+}
+
+.sheet-list li:last-child{
+
+    border-bottom:none;
+
+}
+
+.sheet-tip{
+
+    background:var(--background);
+
+    border-left:4px solid var(--primary);
+
+    border-radius:var(--radius-sm);
+
+    padding:var(--space-2);
+
+    margin-bottom:var(--space-3);
+
+}
+
+.sheet-tip p{
+
+    color:var(--text-light);
+
+    line-height:1.7;
+
+    margin-top:6px;
+
+}
+
+.sheet-close{
+
+    width:100%;
+    height:54px;
+
+    border-radius:var(--radius-pill);
+
+    background:var(--primary);
+
+    color:#FFF;
+
+    font-size:var(--body);
+    font-weight:600;
+
+}
+
+/* ==========================================================
+   CATEGORY LIST
+========================================================== */
+
+.category-header{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--space-2);
+
+    margin-bottom:var(--space-3);
+
+}
+
+.back-button{
+
+    align-self:flex-start;
+
+    color:var(--primary);
+
+    font-size:var(--body);
+    font-weight:600;
+
+}
+
+/* ==========================================================
+   HOUSE INFO
+========================================================== */
+
+.house-info{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:var(--space-2) var(--space-3);
+
+    color:var(--text-light);
+
+    font-size:var(--small);
+
+    margin-bottom:var(--space-3);
+
+}
+
+.house-info strong{
+
+    color:var(--text);
+
+}

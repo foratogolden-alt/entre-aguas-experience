@@ -9,14 +9,16 @@ export default function HeroCard(card) {
 
         <article
             class="hero-card"
-            data-id="${card.target}">
+            data-id="${card.target}"
+            data-screen="${card.screen || 'detail'}">
 
             <div class="hero-card-image">
 
                 <img
                     src="${CONFIG.paths.properties}/${CONFIG.property}/${card.image}"
                     alt="${card.title}"
-                    loading="lazy">
+                    loading="lazy"
+                    onerror="this.onerror=null;this.src='assets/images/ui/placeholder.svg'">
 
             </div>
 
@@ -26,11 +28,13 @@ export default function HeroCard(card) {
 
                     <div class="hero-card-title">
 
+                        ${card.icon ? `
                         <span class="hero-card-icon">
 
                             ${card.icon}
 
                         </span>
+                        ` : ""}
 
                         <h2>
 

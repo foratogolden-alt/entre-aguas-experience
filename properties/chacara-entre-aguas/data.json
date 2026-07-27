@@ -30,7 +30,8 @@
   "concierge": [
     {
       "id": "accommodation",
-      "target": "piscina",
+      "target": "accommodation",
+      "screen": "list",
       "title": "Conheça sua Hospedagem",
       "icon": "🏡",
       "description": "Descubra todos os ambientes e saiba como aproveitar cada espaço.",
@@ -38,7 +39,8 @@
     },
     {
       "id": "region",
-      "target": "socorro",
+      "target": "region",
+      "screen": "list",
       "title": "Explore a Região",
       "icon": "🌄",
       "description": "Restaurantes, cafeterias, passeios e experiências selecionadas.",
@@ -47,14 +49,25 @@
     {
       "id": "connectivity",
       "target": "wifi",
+      "screen": "detail",
       "title": "Conectividade",
       "icon": "📶",
       "description": "Wi-Fi, Smart TV, Alexa e outras facilidades da casa.",
       "image": "images/sala.jpg"
     },
     {
+      "id": "points-of-light",
+      "target": "luz-piscina",
+      "screen": "detail",
+      "title": "Pontos de Luz",
+      "icon": "💡",
+      "description": "Saiba onde ficam os principais interruptores da casa.",
+      "image": "help/piscina-luz.jpg"
+    },
+    {
       "id": "contact",
       "target": "anfitriao",
+      "screen": "detail",
       "title": "Fale com o Anfitrião",
       "icon": "💬",
       "description": "Sempre que precisar estaremos à disposição.",
@@ -209,6 +222,19 @@
       "title": "Conheça Monte Sião",
       "image": "images/monte-siao.jpg",
       "description": "Capital nacional do tricô e excelente opção para compras."
+    }
+  ],
+
+  "pointsOfLight": [
+    {
+      "id": "luz-piscina",
+      "category": "pointsOfLight",
+      "title": "Luz da Piscina",
+      "icon": "💡",
+      "badge": "💡 Ponto de Luz",
+      "subtitle": "Como acender a iluminação da piscina.",
+      "image": "help/piscina-luz.jpg",
+      "description": "[EDITAR: descreva aqui onde fica o interruptor e como acionar a luz da piscina]"
     }
   ],
 

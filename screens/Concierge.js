@@ -40,6 +40,16 @@ export default function Concierge(property) {
 
     ${TipCard(property)}
 
+    <div class="house-info">
+
+        <span>🕒 Check-in: <strong>${property.houseRules.checkin}</strong></span>
+
+        <span>🕒 Check-out: <strong>${property.houseRules.checkout}</strong></span>
+
+        ${property.houseRules.pets ? `<span>🐾 <strong>Pet friendly</strong></span>` : ""}
+
+    </div>
+
     <section class="hero-list">
 
         ${property.concierge

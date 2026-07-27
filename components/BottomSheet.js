@@ -35,6 +35,8 @@ class BottomSheet {
 
             property.connectivity || [],
 
+            property.pointsOfLight || [],
+
             property.contact || []
 
         ];
