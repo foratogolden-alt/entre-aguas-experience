@@ -12,6 +12,7 @@ import {
 
 import Splash from "../../screens/Splash.js";
 import Concierge from "../../screens/Concierge.js";
+import CategoryList from "../../screens/CategoryList.js";
 import BottomSheet from "../../components/BottomSheet.js";
 
 /* ==========================================================
@@ -46,6 +47,7 @@ function registerScreens() {
 
     Router.register("splash", Splash);
     Router.register("concierge", Concierge);
+    Router.register("category", CategoryList);
 
 }
 
@@ -74,7 +76,29 @@ function registerEvents() {
 
         if (heroCard) {
 
-            BottomSheet.open(heroCard.dataset.id);
+            if (heroCard.dataset.screen === "list") {
+
+                Router.navigate("category", {
+                    property: getProperty(),
+                    category: heroCard.dataset.id
+                });
+
+            } else {
+
+                BottomSheet.open(heroCard.dataset.id);
+
+            }
+
+            return;
+
+        }
+
+        // Botão Voltar (tela de categoria)
+        const backButton = event.target.closest(".back-button");
+
+        if (backButton) {
+
+            Router.navigate("concierge", getProperty());
 
             return;
 
